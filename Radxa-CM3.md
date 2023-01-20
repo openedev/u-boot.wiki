@@ -1,5 +1,3 @@
-Welcome to the u-boot wiki!
-
 radxa-cm3 build
 
 ```
